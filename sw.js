@@ -1,4 +1,4 @@
-const CACHE = 'rev84';
+const CACHE = 'rev85';
 
 self.addEventListener('install', e => {
   self.skipWaiting();
